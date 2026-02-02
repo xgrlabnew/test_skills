@@ -1,0 +1,23 @@
+# 核心
+anthropic>=0.40.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# HTTP 客户端
+httpx>=0.27.0
+aiohttp>=3.9.0
+
+# Git 操作
+gitpython>=3.1.40
+
+# CLI
+rich>=13.7.0
+prompt-toolkit>=3.0.40
+
+# 数据处理
+pydantic>=2.5.0
+
+# 测试
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0

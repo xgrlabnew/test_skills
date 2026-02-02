@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 环境
+.env
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 数据
+data/sessions/*
+data/cache/*
+data/registry.json
+!data/sessions/.gitkeep
+!data/cache/.gitkeep
+
+# 日志
+logs/*
+*.log
+
+# 技能 (下载的)
+skills/community/*
+skills/official/*
+!skills/*/.gitkeep
+
+# 系统文件
+.DS_Store
+Thumbs.db

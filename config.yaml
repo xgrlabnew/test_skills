@@ -1,0 +1,42 @@
+app:
+  name: "DeepSeek Skills Console"
+  version: "1.0.0"
+  debug: false
+
+skills:
+  sources:
+    - name: "official"
+      repo: "anthropics/skills"
+      branch: "main"
+      local_dir: "skills/official"
+
+    - name: "levnikolaevich"
+      repo: "levnikolaevich/claude-code-skills"
+      branch: "main"
+      local_dir: "skills/community/levnikolaevich"
+
+    - name: "superpowers"
+      repo: "obra/superpowers"
+      branch: "main"
+      local_dir: "skills/community/obra"
+
+  auto_update: true
+  update_interval: 86400  # 24小时
+
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+  temperature: 0.7
+  max_tokens: 4096
+  timeout: 60
+
+session:
+  max_history: 50
+  timeout: 1800  # 30分钟
+  persist: true
+
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+  rotation: "1 day"
+  retention: "30 days"

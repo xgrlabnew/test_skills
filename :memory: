@@ -1,0 +1,32 @@
+{
+  "test-skill": {
+    "name": "test-skill",
+    "description": "Test",
+    "usage_hint": "Test",
+    "category": "Test",
+    "local_path": "/tmp/test",
+    "skill_file": "/tmp/test/SKILL.md",
+    "version": "",
+    "installed_at": "2026-02-01T17:22:03.491041"
+  },
+  "skill1": {
+    "name": "skill1",
+    "description": "Skill 1",
+    "usage_hint": "Test 1",
+    "category": "A",
+    "local_path": "/tmp/1",
+    "skill_file": "/tmp/1/SKILL.md",
+    "version": "",
+    "installed_at": "2026-02-01T17:22:03.491534"
+  },
+  "skill2": {
+    "name": "skill2",
+    "description": "Skill 2",
+    "usage_hint": "Test 2",
+    "category": "B",
+    "local_path": "/tmp/2",
+    "skill_file": "/tmp/2/SKILL.md",
+    "version": "",
+    "installed_at": "2026-02-01T17:22:03.491535"
+  }
+}
